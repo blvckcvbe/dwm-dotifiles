@@ -1,0 +1,21 @@
+ls
+vim
+edwm
+ls
+fastfetch 
+btw
+vim
+edit
+clear
+grep
+ls
+ls -la
+ls -a
+clear
+vim
+edwm
+est
+ist
+sudo make clean install
+cd
+git clone https://github.com/swarooppatilx/dotfiles/tree/main/slstatus

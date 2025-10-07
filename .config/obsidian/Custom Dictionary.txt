@@ -1,0 +1,9 @@
+Decameters
+arenthesis
+ivide
+ubtract
+ultiply
+unt
+xcuse
+xponents
+checksum_v1 = c488cfcfef62fe78fd376b1f1f875f27

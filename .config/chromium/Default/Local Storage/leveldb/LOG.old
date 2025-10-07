@@ -1,0 +1,50 @@
+2025/09/20-18:04:41.506 8 Reusing MANIFEST /home/hermes/.config/chromium/Default/Local Storage/leveldb/MANIFEST-000001
+2025/09/20-18:04:41.510 8 Recovering log #51
+2025/09/20-18:04:41.510 8 Level-0 table #54: started
+2025/09/20-18:04:41.513 8 Level-0 table #54: 30587 bytes OK
+2025/09/20-18:04:41.515 8 Delete type=0 #51
+2025/09/20-18:07:20.126 a Level-0 table #57: started
+2025/09/20-18:07:20.129 a Level-0 table #57: 32560 bytes OK
+2025/09/20-18:07:20.132 a Delete type=0 #55
+2025/09/20-18:09:45.587 a Level-0 table #59: started
+2025/09/20-18:09:45.590 a Level-0 table #59: 34106 bytes OK
+2025/09/20-18:09:45.593 a Delete type=0 #56
+2025/09/20-18:09:45.593 a Compacting 4@0 + 1@1 files
+2025/09/20-18:09:45.599 a Generated table #60@0: 178 keys, 148583 bytes
+2025/09/20-18:09:45.599 a Compacted 4@0 + 1@1 files => 148583 bytes
+2025/09/20-18:09:45.601 a compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/20-18:09:45.602 a Delete type=2 #57
+2025/09/20-18:09:45.602 a Delete type=2 #52
+2025/09/20-18:09:45.602 a Delete type=2 #54
+2025/09/20-18:09:45.602 a Delete type=2 #59
+2025/09/20-18:09:45.602 a Delete type=2 #50
+2025/09/20-18:10:39.003 a Level-0 table #62: started
+2025/09/20-18:10:39.006 a Level-0 table #62: 35544 bytes OK
+2025/09/20-18:10:39.009 a Delete type=0 #58
+2025/09/20-18:12:31.802 a Level-0 table #64: started
+2025/09/20-18:12:31.805 a Level-0 table #64: 37146 bytes OK
+2025/09/20-18:12:31.808 a Delete type=0 #61
+2025/09/20-18:13:25.204 a Level-0 table #66: started
+2025/09/20-18:13:25.207 a Level-0 table #66: 38071 bytes OK
+2025/09/20-18:13:25.210 a Delete type=0 #63
+2025/09/20-18:14:21.664 a Level-0 table #68: started
+2025/09/20-18:14:21.668 a Level-0 table #68: 39557 bytes OK
+2025/09/20-18:14:21.670 a Delete type=0 #65
+2025/09/20-18:14:21.670 a Compacting 4@0 + 1@1 files
+2025/09/20-18:14:21.675 a Generated table #69@0: 178 keys, 154422 bytes
+2025/09/20-18:14:21.675 a Compacted 4@0 + 1@1 files => 154422 bytes
+2025/09/20-18:14:21.678 a compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/20-18:14:21.679 a Delete type=2 #60
+2025/09/20-18:14:21.679 a Delete type=2 #66
+2025/09/20-18:14:21.679 a Delete type=2 #64
+2025/09/20-18:14:21.679 a Delete type=2 #62
+2025/09/20-18:14:21.679 a Delete type=2 #68
+2025/09/20-18:15:17.018 a Level-0 table #71: started
+2025/09/20-18:15:17.020 a Level-0 table #71: 41490 bytes OK
+2025/09/20-18:15:17.022 a Delete type=0 #67
+2025/09/20-18:15:41.347 a Level-0 table #73: started
+2025/09/20-18:15:41.350 a Level-0 table #73: 42678 bytes OK
+2025/09/20-18:15:41.352 a Delete type=0 #70
+2025/09/20-18:15:43.821 a Level-0 table #75: started
+2025/09/20-18:15:43.824 a Level-0 table #75: 43035 bytes OK
+2025/09/20-18:15:43.826 a Delete type=0 #72
